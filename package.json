@@ -1,0 +1,16 @@
+{
+  "name": "bot-lookup",
+  "version": "1.0.0",
+  "description": "Discord lookup bot using the Brixhub API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "undici": "^6.21.0"
+  }
+}
